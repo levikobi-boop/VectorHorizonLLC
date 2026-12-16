@@ -1128,3 +1128,67 @@ body.ai {
   height: 100%;
   border: 0;
 }
+
+/* ─── Follow page / social links ───────────────────────────────────── */
+.follow-page { padding-top: calc(var(--nav-h) + 64px); min-height: 80vh; }
+.follow-head { text-align: center; margin-bottom: 40px; }
+.follow-logo { width: 72px; height: 72px; margin: 0 auto 20px; border-radius: 16px; }
+.follow-head .section-sub { margin: 0 auto; }
+
+.social-list {
+  list-style: none;
+  max-width: 520px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  transition: transform 0.2s, border-color 0.2s, background 0.2s;
+}
+.social-link:hover {
+  color: var(--text);
+  border-color: var(--accent2);
+  background: rgba(132, 94, 247, 0.08);
+  transform: translateY(-2px);
+}
+
+.social-icon {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.social-icon svg { width: 26px; height: 26px; fill: #fff; }
+.social-icon.youtube  { background: #ff0000; }
+.social-icon.tiktok   { background: #000; border: 1px solid rgba(255,255,255,0.15); }
+.social-icon.facebook { background: #0866ff; }
+.social-icon.instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+.social-icon.x        { background: #000; border: 1px solid rgba(255,255,255,0.15); }
+
+.social-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.social-name { font-weight: 700; font-size: 1.05rem; }
+.social-handle { color: var(--muted); font-size: 0.9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.social-arrow { color: var(--muted); font-size: 1.3rem; transition: transform 0.2s, color 0.2s; }
+.social-link:hover .social-arrow { color: var(--accent); transform: translateX(4px); }
+
+.follow-foot { text-align: center; color: var(--muted); margin-top: 40px; }
+
+/* compact icon row (Contact section) */
+.social-row { display: flex; justify-content: center; gap: 12px; margin-top: 28px; }
+.social-row a { display: block; transition: transform 0.2s; }
+.social-row a:hover { transform: translateY(-2px); }
+.social-row .social-icon { width: 44px; height: 44px; flex-basis: 44px; }
+.social-row .social-icon svg { width: 22px; height: 22px; }
